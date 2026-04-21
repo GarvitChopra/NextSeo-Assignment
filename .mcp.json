@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nextdev-cursor-extension": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\dell\\AppData\\Local\\Temp\\nextdev-interviews\\RrDeXBlSVZYdZLckA7Fq-1776793710611\\.nextdev\\mcp-bridge.cjs"
+      ]
+    }
+  }
+}
